@@ -6,6 +6,7 @@ We plan to use the The Movie Database API to access data, trailers, etc for movi
 
 **Domain objects:**
 Professional Movies
+
 _Relation with other Domain Objects:_ 
 1. Movies can be in multiple categories
 2. Movies can have many reviews and comments
