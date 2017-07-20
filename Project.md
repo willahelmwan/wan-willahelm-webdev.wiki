@@ -5,6 +5,7 @@ At NeuTube, our mission is to develop a website that will allow users to search 
 We plan to use the The Movie Database API to access data, trailers, etc for movies that users may want to research and the YouTube API to provide streaming video content for users to search and watch.  Our site will allow users to favorite movies and videos by adding them to their favorites and/or watch later lists, as well as comment on videos, movies, and reviews.
 
 **Domain objects:**
+
 Professional Movies
 
 _Relation with other Domain Objects:_ 
@@ -13,6 +14,7 @@ _Relation with other Domain Objects:_
 3. Movies can be in multiple watchlist
 
 User-uploaded videos
+
 _Relation with other Domain Objects:_
 1. Videos can be in multiple categories
 2. Videos can have multiple reviews, comments, likes
@@ -20,25 +22,31 @@ _Relation with other Domain Objects:_
 4. Videos can be in multiple watchlist
 
 Comments
+
 _Relation with other Domain Objects:_
 1. A comment belongs to a specific movie or video
 2. A comment can have multiple reply comments
 
 Categories
+
 _Relation with other Domain Objects:_
 1. A category has many movies and video
 
 
 Channel
+
 _Relation with other Domain Objects:_
 1. A channel can have multiple videos
 
 Watchlist
+
 _Relation with other Domain Objects:_
 1. A watchlist can have many movies and videos
 
 **Human users:**
+
 Anonymous: Anonymous users can view free content and use the search database, but they cannot save favorites or comment on videos.
+
 _Goals:_
 1. Search database of movies and videos
 2. View extremely limited movies and videos
@@ -46,12 +54,14 @@ _Goals:_
 _User to User relation:_
 None
 
-_User to Domain Object relation:  _
+_User to Domain Object relation:_
+
 1. Anonymous user can search for movies and videos
 2. Anonymous user can watch limited movies and videos
 
 
 Registered Unpaid View-only User (limited movie selection): Registered, unpaid users can view content and search the database.  They can also comment on movies and videos and create a list of favorite videos.
+
 _Goals:_
 1. Search database of movies and videos
 2. Comment on movies and videos
@@ -70,7 +80,8 @@ _User to Domain Object relation:_
 4. A user can report a comment or video
 
 Registered Content Creator
-_Goals: _
+
+_Goals:_
 1. Search database of movies and videos
 2. Comment on movies and videos
 3. Create their movies/videos watchlist
@@ -91,6 +102,7 @@ _User to Domain Object relation:_
 6. A creator can upload/delete multiple videos
 
 Registered Paid View-only User (without ads):
+
 _Goals:_
 1. Search database of movies and videos
 2. Comment on movies and videos
@@ -123,7 +135,8 @@ Admin (cannot create other admins): An admin can remove/ban users and edit some 
 Super Admin (full access): The super admin has full privileges to edit the website in any way they choose.  This is the site owner/operator who can take the site offline, delete it altogether, and create admins and moderators.
 
 
-**Potential APIs: **
+**Potential APIs:**
+
 Paypal 
 Google Client Authentication API
 Facebook Authentication API
