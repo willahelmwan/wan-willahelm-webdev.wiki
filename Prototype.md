@@ -1,7 +1,7 @@
 Prototype Testing Instructions:
 
 User to User Relations:
-1. Navigate to the project homepage at http://wan-willahelm-webdev.herokuapp.com/
+1. Navigate to the project homepage at https://wan-willahelm-webdev.herokuapp.com/project/#!/
 
 2. Select Register from the menu and create a first user, then create a second user.
 
