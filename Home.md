@@ -11,5 +11,5 @@ Web Development
 
 
 Links:
-https://dashboard.heroku.com/apps/wan-willahelm-webdev
+http://wan-willahelm-webdev.herokuapp.com/
 
