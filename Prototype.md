@@ -18,7 +18,8 @@ User to User Relations:
 8. Click on the user profile button on the bottom right of the page to navigate to your own profile and see the other user listed among those your are following. You should now see on both profiles a list containing the user/s who you have followed. ***** We ran out of time to implement this fully.  It works, but we have duplicates of followed users. *****
 
 Admin to User Relation:
-If you would like to test the admin feature, you will have to create another user and go into the database manually to change the role attribute of user from "USER" to "ADMIN". 
+
+** If you would like to test the admin feature, you will have to create another user and go into the database manually to change the role attribute of user from "USER" to "ADMIN". **
 
 1. Login as admin and navigate to the profile. 
 
