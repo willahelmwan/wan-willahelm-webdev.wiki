@@ -1,0 +1,3 @@
+Use Case 6
+
+Depending on your user type, you will see different things on your profile page.  All registered users will see a list of users that they are following as well as a button that shows all comments a user has made on movies.  If you click on a comment in your list of comments, you will be directed to the details page of that movie.  If you are a critic, you will also see a list of all your reviews and be able to navigate to the movie details page for those reviews.
